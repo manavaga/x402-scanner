@@ -1,38 +1,5 @@
 [
   {
-    "timestamp": "2026-09-04T10:24:03.587Z",
-    "stats": {
-      "totalTransactions": null,
-      "totalVolume": null,
-      "uniqueBuyers": ".",
-      "uniqueSellers": ",",
-      "avgTxSize": null,
-      "lastUpdated": "2026-09-04"
-    },
-    "sourcesStatus": [
-      {
-        "source": "x402scan",
-        "hasData": false,
-        "rawLength": 2054203
-      },
-      {
-        "source": "x402list",
-        "hasData": false,
-        "rawLength": 149582
-      },
-      {
-        "source": "dune",
-        "hasData": false,
-        "rawLength": 0
-      },
-      {
-        "source": "ecosystem",
-        "hasData": true,
-        "rawLength": 52720
-      }
-    ]
-  },
-  {
     "timestamp": "2026-09-05T09:51:00.387Z",
     "stats": {
       "totalTransactions": null,
@@ -2966,6 +2933,39 @@
         "source": "ecosystem",
         "hasData": true,
         "rawLength": 59827
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-16T01:49:44.687Z",
+    "stats": {
+      "totalTransactions": "50",
+      "totalVolume": "0.01.",
+      "uniqueBuyers": null,
+      "uniqueSellers": ",",
+      "avgTxSize": null,
+      "lastUpdated": "2026-12-16"
+    },
+    "sourcesStatus": [
+      {
+        "source": "x402scan",
+        "hasData": false,
+        "rawLength": 2242024
+      },
+      {
+        "source": "x402list",
+        "hasData": false,
+        "rawLength": 0
+      },
+      {
+        "source": "dune",
+        "hasData": false,
+        "rawLength": 0
+      },
+      {
+        "source": "ecosystem",
+        "hasData": true,
+        "rawLength": 59445
       }
     ]
   }
